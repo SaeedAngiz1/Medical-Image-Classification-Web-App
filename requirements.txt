@@ -1,0 +1,38 @@
+# Core Deep Learning Frameworks
+tensorflow>=2.13.0
+keras>=2.13.0
+
+# Scientific Computing
+numpy>=1.23.0
+pandas>=1.5.0
+scipy>=1.10.0
+
+# Machine Learning
+scikit-learn>=1.2.0
+
+# Image Processing
+Pillow>=9.5.0
+opencv-python>=4.7.0
+imageio>=2.25.0
+
+# Data Visualization
+matplotlib>=3.7.0
+seaborn>=0.12.0
+plotly>=5.14.0
+
+# Jupyter Notebook
+jupyter>=1.0.0
+ipykernel>=6.21.0
+ipywidgets>=8.0.0
+
+# Utilities
+tqdm>=4.65.0
+opendatasets>=0.1.22
+
+# Kaggle API (for dataset download)
+kaggle>=1.5.13
+
+# Additional utilities
+h5py>=3.8.0
+pydot>=1.4.2
+graphviz>=0.20.1
